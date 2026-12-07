@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NINENUH CAFÉ — Specialty Coffee & Jasmine Tea in Phnom Penh</title>
+<meta name="description" content="NINENUH CAFÉ — specialty coffee and fresh jasmine tea in Steung Mean Chey, Phnom Penh. A calm, plant-filled space for slow mornings and good conversations.">
+<meta property="og:title" content="NINENUH CAFÉ — Phnom Penh">
+<meta property="og:description" content="Specialty coffee and jasmine tea in Steung Mean Chey, Phnom Penh.">
+<meta property="og:type" content="restaurant.restaurant">
+<meta property="og:image" content="assets/photos/hero.jpg">
+<meta name="theme-color" content="#120d0a">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Inter:wght@300;400;500;600&family=Kantumruy+Pro:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "CafeOrCoffeeShop",
+  "name": "NINENUH CAFÉ",
+  "image": "assets/photos/hero.jpg",
+  "telephone": "+85593988815",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "St 5C",
+    "addressLocality": "Steung Mean Chey, Phnom Penh",
+    "addressCountry": "KH"
+  },
+  "servesCuisine": ["Coffee", "Jasmine tea"]
+}
+</script>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23120d0a'/%3E%3Ctext x='32' y='45' font-family='Georgia,serif' font-size='32' fill='%23c9a15a' text-anchor='middle'%3EN%3C/text%3E%3C/svg%3E">
+</head>
+<body>
+
+<!-- ─────────────────────────  NAV  ───────────────────────── -->
+<header class="nav" id="nav">
+  <a href="#home" class="brand" aria-label="NINENUH CAFÉ — home">
+    <span class="brand__mark">N</span>
+    <span class="brand__text">
+      <strong>NINENUH</strong>
+      <em data-i18n="brand.sub">CAFÉ · PHNOM PENH</em>
+    </span>
+  </a>
+
+  <nav class="nav__links" id="navLinks" aria-label="Main">
+    <a href="#home" data-i18n="nav.home">Home</a>
+    <a href="#about" data-i18n="nav.about">About</a>
+    <a href="#menu" data-i18n="nav.menu">Menu</a>
+    <a href="#gallery" data-i18n="nav.gallery">Gallery</a>
+    <a href="#why" data-i18n="nav.why">Why us</a>
+    <a href="#visit" data-i18n="nav.visit">Visit</a>
+  </nav>
+
+  <div class="nav__actions">
+    <div class="lang" role="group" aria-label="Language">
+      <button class="lang__btn is-active" data-lang="en" aria-pressed="true">EN</button>
+      <span class="lang__sep" aria-hidden="true">|</span>
+      <button class="lang__btn" data-lang="km" aria-pressed="false" lang="km">ខ្មែរ</button>
+    </div>
+    <a href="#menu" class="btn btn--small" data-i18n="nav.order">Order now</a>
+    <button class="burger" id="burger" aria-label="Menu" aria-expanded="false" aria-controls="navLinks">
+      <span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<!-- ─────────────────────────  HERO  ───────────────────────── -->
+<section class="hero" id="home">
+  <div class="hero__copy">
+    <p class="eyebrow"><span class="eyebrow__dot"></span><span data-i18n="hero.eyebrow">Steung Mean Chey · Phnom Penh</span></p>
+    <h1 class="hero__title">
+      <span data-i18n="hero.line1">Slow mornings,</span>
+      <em data-i18n="hero.line2">good coffee.</em>
+    </h1>
+    <p class="hero__lede" data-i18n="hero.lede">
+      A plant-filled corner of Phnom Penh serving specialty coffee and fresh jasmine tea —
+      daylight, concrete, quiet, and the smell of beans.
+    </p>
+    <div class="hero__cta">
+      <a href="#menu" class="btn" data-i18n="hero.cta1">Order now</a>
+      <a href="#visit" class="btn btn--ghost" data-i18n="hero.cta2">Find us</a>
+    </div>
+    <ul class="hero__facts">
+      <li><b data-i18n="hero.fact1.k">Coffee</b><span data-i18n="hero.fact1.v">Single origin, iced</span></li>
+      <li><b data-i18n="hero.fact2.k">Jasmine tea</b><span data-i18n="hero.fact2.v">Four house blends</span></li>
+      <li><b data-i18n="hero.fact3.k">Delivery</b><span data-i18n="hero.fact3.v">On Foodpanda</span></li>
+    </ul>
+  </div>
+
+  <div class="hero__media">
+    <figure class="hero__frame" data-parallax>
+      <img src="assets/photos/hero.jpg" alt="Marble table with a matcha latte inside NINENUH CAFÉ" width="1200" height="1600" fetchpriority="high">
+    </figure>
+    <div class="hero__badge">
+      <span class="hero__badge-num">5C</span>
+      <span data-i18n="hero.badge">Street 5C · Steung Mean Chey</span>
+    </div>
+  </div>
+</section>
+
+<!-- ─────────────────────────  TICKER  ───────────────────────── -->
+<div class="ticker" aria-hidden="true">
+  <div class="ticker__track">
+    <span data-i18n="ticker.1">JASMINE TEA</span><i>✦</i><span data-i18n="ticker.2">SPECIALTY COFFEE</span><i>✦</i><span data-i18n="ticker.3">SLOW MORNINGS</span><i>✦</i>
+    <span data-i18n="ticker.4">PHNOM PENH</span><i>✦</i><span data-i18n="ticker.1">JASMINE TEA</span><i>✦</i><span data-i18n="ticker.2">SPECIALTY COFFEE</span><i>✦</i>
+    <span data-i18n="ticker.3">SLOW MORNINGS</span><i>✦</i><span data-i18n="ticker.4">PHNOM PENH</span><i>✦</i>
+  </div>
+</div>
+
+<!-- ─────────────────────────  ABOUT  ───────────────────────── -->
+<section class="about section" id="about">
+  <div class="about__media">
+    <figure class="about__img about__img--tall reveal">
+      <img src="assets/photos/about-quote.jpg" alt="Interior with plants and a wall quote" width="1200" height="1600" loading="lazy">
+    </figure>
+    <figure class="about__img about__img--small reveal" data-delay="1">
+      <img src="assets/photos/about-bar.jpg" alt="Bar counter with wooden top and stools" width="1200" height="1600" loading="lazy">
+    </figure>
+  </div>
+
+  <div class="about__copy">
+    <p class="eyebrow"><span class="eyebrow__dot"></span><span data-i18n="about.eyebrow">Our place</span></p>
+    <h2 class="section__title" data-i18n="about.title">A calm room in a loud city</h2>
+    <p data-i18n="about.p1">
+      NINENUH is a small café in Steung Mean Chey built around two things we care about:
+      coffee we can stand behind, and a room you don't want to leave.
+    </p>
+    <p data-i18n="about.p2">
+      Concrete floors, warm wood, a lot of green. Morning light through the blinds,
+      ceiling fans turning, and a corner that stays quiet enough to think.
+    </p>
+    <blockquote class="about__quote">
+      <p data-i18n="about.quote">“It always seems impossible until it's done.”</p>
+      <cite data-i18n="about.cite">— on our wall, and on our good days</cite>
+    </blockquote>
+  </div>
+</section>
+
+<!-- ─────────────────────────  MENU  ───────────────────────── -->
+<section class="menu section" id="menu">
+  <header class="section__head">
+    <p class="eyebrow"><span class="eyebrow__dot"></span><span data-i18n="menu.eyebrow">The menu</span></p>
+    <h2 class="section__title" data-i18n="menu.title">Coffee, tea, and the in-between</h2>
+    <p class="section__lede" data-i18n="menu.lede">Everything is made to order. Prices are in US dollars; riel accepted.</p>
+  </header>
+
+  <div class="promos">
+    <article class="promo reveal">
+      <span class="promo__tag" data-i18n="promo1.tag">Morning</span>
+      <h3 data-i18n="promo1.title">Happy hour — 15% off</h3>
+      <p data-i18n="promo1.text">Buy two cups of coffee and take 15% off the pair.</p>
+    </article>
+    <article class="promo reveal" data-delay="1">
+      <span class="promo__tag" data-i18n="promo2.tag">Upgrade</span>
+      <h3 data-i18n="promo2.title">Buy L, get M free</h3>
+      <p data-i18n="promo2.text">Order a large and a medium comes with it.</p>
+    </article>
+  </div>
+
+  <div class="menu__grid">
+    <div class="menu__col">
+      <h3 class="menu__group" data-i18n="menu.jasmine">Jasmine tea</h3>
+      <ul class="menu__list">
+        <li class="menu__item">
+          <div><b data-i18n="item.passion">Tropical Passion Jasmine Tea</b>
+               <span data-i18n="item.passion.d">Jasmine tea shaken with tropical passion fruit.</span></div>
+          <em>L $2.50</em>
+        </li>
+        <li class="menu__item">
+          <div><b data-i18n="item.peach">Peach Jasmine Tea</b>
+               <span data-i18n="item.peach.d">Soft peach and jasmine, lightly sweet.</span></div>
+          <em>L $2.50</em>
+        </li>
+        <li class="menu__item">
+          <div><b data-i18n="item.grape">Grape Soda Green Tea</b>
+               <span data-i18n="item.grape.d">Green tea, grape, and a sparkle of soda.</span></div>
+          <em>L $2.50</em>
+        </li>
+        <li class="menu__item">
+          <div><b data-i18n="item.mango">Mango Golden Jasmine Tea</b>
+               <span data-i18n="item.mango.d">Ripe mango with golden jasmine tea.</span></div>
+          <em>L $2.50</em>
+        </li>
+      </ul>
+
+      <h3 class="menu__group menu__group--mt" data-i18n="menu.coffee">Coffee</h3>
+      <ul class="menu__list">
+        <li class="menu__item">
+          <div><b data-i18n="item.latte">Iced Latte</b>
+               <span data-i18n="item.latte.d">Espresso and fresh milk over ice.</span></div>
+          <em>M $1.62 · L $1.99</em>
+        </li>
+        <li class="menu__item">
+          <div><b data-i18n="item.guatemala">Guatemala — single origin</b>
+               <span data-i18n="item.guatemala.d">Iced latte with single-origin Guatemalan beans.</span></div>
+          <em>M $2.17 · L $2.68</em>
+        </li>
+      </ul>
+    </div>
+
+    <div class="menu__boards">
+      <figure class="board reveal" data-zoom="assets/menu/menu-tea.jpg">
+        <img src="assets/menu/menu-tea.jpg" alt="NINENUH jasmine tea menu" width="900" height="1272" loading="lazy">
+        <figcaption data-i18n="menu.board1">Jasmine tea menu</figcaption>
+      </figure>
+      <figure class="board reveal" data-delay="1" data-zoom="assets/menu/menu-coffee.jpg">
+        <img src="assets/menu/menu-coffee.jpg" alt="NINENUH coffee menu" width="900" height="1273" loading="lazy">
+        <figcaption data-i18n="menu.board2">Coffee menu</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<!-- ─────────────────────────  GALLERY  ───────────────────────── -->
+<section class="gallery section" id="gallery">
+  <header class="section__head">
+    <p class="eyebrow"><span class="eyebrow__dot"></span><span data-i18n="gallery.eyebrow">The room</span></p>
+    <h2 class="section__title" data-i18n="gallery.title">Inside NINENUH</h2>
+    <p class="section__lede" data-i18n="gallery.lede">Plants, concrete, daylight, and rain on the windows.</p>
+  </header>
+
+  <div class="gallery__grid">
+    <figure class="shot shot--wide" data-zoom="assets/photos/g-hall.jpg">
+      <img src="assets/photos/g-hall.jpg" alt="Long wooden tables and pendant lamps" width="1200" height="1600" loading="lazy">
+    </figure>
+    <figure class="shot" data-zoom="assets/photos/g-plants.jpg">
+      <img src="assets/photos/g-plants.jpg" alt="Monstera plants by the glass wall" width="1200" height="1600" loading="lazy">
+    </figure>
+    <figure class="shot" data-zoom="assets/photos/g-shelf.jpg">
+      <img src="assets/photos/g-shelf.jpg" alt="Shelves with keepsakes and plants" width="1200" height="1600" loading="lazy">
+    </figure>
+    <figure class="shot shot--tall" data-zoom="assets/photos/g-table.jpg">
+      <img src="assets/photos/g-table.jpg" alt="Concrete pillar table in the main room" width="1200" height="1600" loading="lazy">
+    </figure>
+    <figure class="shot" data-zoom="assets/photos/g-rain.jpg">
+      <img src="assets/photos/g-rain.jpg" alt="Rain falling outside the café windows" width="1200" height="1600" loading="lazy">
+    </figure>
+    <figure class="shot" data-zoom="assets/photos/about-quote.jpg">
+      <img src="assets/photos/about-quote.jpg" alt="Wall quote and plants" width="1200" height="1600" loading="lazy">
+    </figure>
+    <figure class="shot" data-zoom="assets/photos/about-bar.jpg">
+      <img src="assets/photos/about-bar.jpg" alt="Bar seating along the window" width="1200" height="1600" loading="lazy">
+    </figure>
+    <figure class="shot" data-zoom="assets/photos/hero.jpg">
+      <img src="assets/photos/hero.jpg" alt="Matcha latte on a marble table" width="1200" height="1600" loading="lazy">
+    </figure>
+  </div>
+</section>
+
+<!-- ─────────────────────────  WHY  ───────────────────────── -->
+<section class="why section" id="why">
+  <header class="section__head">
+    <p class="eyebrow"><span class="eyebrow__dot"></span><span data-i18n="why.eyebrow">Why NINENUH</span></p>
+    <h2 class="section__title" data-i18n="why.title">Four reasons people stay</h2>
+  </header>
+
+  <div class="why__grid">
+    <article class="why__card reveal">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h11v6a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4V8Zm11 1h2.5a2.5 2.5 0 0 1 0 5H15"/><path d="M7 4v2M10 4v2M13 4v2"/></svg>
+      <h3 data-i18n="why.1.t">Coffee we can stand behind</h3>
+      <p data-i18n="why.1.d">Single-origin beans, pulled and iced to order — no shortcuts in the cup.</p>
+    </article>
+    <article class="why__card reveal" data-delay="1">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v18M5 8c0-2 3-3 7-3s7 1 7 3-3 4-7 4-7 2-7 4 3 3 7 3 7-1 7-3"/></svg>
+      <h3 data-i18n="why.2.t">Tea made fresh</h3>
+      <p data-i18n="why.2.d">Jasmine tea shaken with real fruit, four blends, every day.</p>
+    </article>
+    <article class="why__card reveal" data-delay="2">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 19V9l8-5 8 5v10"/><path d="M9 19v-6h6v6"/></svg>
+      <h3 data-i18n="why.3.t">A room to slow down</h3>
+      <p data-i18n="why.3.d">Natural light, plants, and space between the tables.</p>
+    </article>
+    <article class="why__card reveal" data-delay="3">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7h11v8H3zM14 10h4l3 3v2h-7z"/><circle cx="7" cy="17" r="2"/><circle cx="17" cy="17" r="2"/></svg>
+      <h3 data-i18n="why.4.t">Delivered to you</h3>
+      <p data-i18n="why.4.d">Order on Foodpanda when you'd rather stay in.</p>
+    </article>
+  </div>
+</section>
+
+<!-- ─────────────────────────  VISIT  ───────────────────────── -->
+<section class="visit section" id="visit">
+  <div class="visit__copy">
+    <p class="eyebrow"><span class="eyebrow__dot"></span><span data-i18n="visit.eyebrow">Come by</span></p>
+    <h2 class="section__title" data-i18n="visit.title">Find us in Steung Mean Chey</h2>
+
+    <ul class="visit__list">
+      <li>
+        <span class="visit__k" data-i18n="visit.address">Address</span>
+        <a id="addrLink" href="#" target="_blank" rel="noopener">
+          <span data-i18n="visit.addressValue">St 5C, Steung Mean Chey, Phnom Penh</span>
+        </a>
+      </li>
+      <li>
+        <span class="visit__k" data-i18n="visit.phone">Phone</span>
+        <a id="phoneLink" href="tel:+85593988815">093 98 88 15</a>
+      </li>
+      <li id="hoursRow" hidden>
+        <span class="visit__k" data-i18n="visit.hours">Hours</span>
+        <span id="hoursValue"></span>
+      </li>
+      <li>
+        <span class="visit__k" data-i18n="visit.delivery">Delivery</span>
+        <span data-i18n="visit.deliveryValue">Available on Foodpanda</span>
+      </li>
+    </ul>
+
+    <div class="visit__cta">
+      <a href="tel:+85593988815" class="btn" data-i18n="visit.call">Call to order</a>
+      <a id="mapsLink" class="btn btn--ghost" href="#" target="_blank" rel="noopener" data-i18n="visit.directions">Get directions</a>
+    </div>
+  </div>
+
+  <div class="visit__map">
+    <iframe id="mapFrame" title="Map to NINENUH CAFÉ" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+  </div>
+</section>
+
+<!-- ─────────────────────────  FOOTER  ───────────────────────── -->
+<footer class="footer">
+  <div class="footer__top">
+    <div class="footer__brand">
+      <span class="brand__mark">N</span>
+      <div>
+        <strong>NINENUH CAFÉ</strong>
+        <p data-i18n="footer.tag">Coffee & jasmine tea · Steung Mean Chey, Phnom Penh</p>
+      </div>
+    </div>
+    <nav class="footer__links" aria-label="Footer">
+      <a href="#menu" data-i18n="nav.menu">Menu</a>
+      <a href="#gallery" data-i18n="nav.gallery">Gallery</a>
+      <a href="#visit" data-i18n="nav.visit">Visit</a>
+      <a href="tel:+85593988815">093 98 88 15</a>
+    </nav>
+  </div>
+  <p class="footer__note">
+    <span data-i18n="footer.rights">© <span id="year"></span> NINENUH CAFÉ. All rights reserved.</span>
+  </p>
+</footer>
+
+<!-- lightbox -->
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Image viewer" hidden>
+  <button class="lightbox__close" data-close aria-label="Close">×</button>
+  <button class="lightbox__nav lightbox__nav--prev" data-prev aria-label="Previous">‹</button>
+  <img id="lightboxImg" src="" alt="">
+  <button class="lightbox__nav lightbox__nav--next" data-next aria-label="Next">›</button>
+</div>
+
+<script src="js/config.js"></script>
+<script src="js/i18n.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
